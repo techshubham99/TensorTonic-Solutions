@@ -1,7 +1,8 @@
-import pandas as pd 
+import numpy as np
 
-def dot_product(x,y):
-    x = pd.Series(x)
-    y = pd.Series(y)
-
-    return float(x.dot(y))
+def dot_product(x: list, y: list) -> float:
+    """
+    Returns the dot product as a float.
+    """
+    return float(np.dot(x, y))
+    pass
